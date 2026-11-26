@@ -5,8 +5,9 @@ export const PROFILE: Profile = {
   firstName: 'Andrei',
   role: 'Full-Stack Developer (.NET + Angular)',
   tagline: [
-    'Full-Stack Developer with 2+ years of experience building web applications with .NET (C#) and Angular through personal and freelance projects.',
-    'Currently working in back-office operations for Italian insurance providers, where I use code to automate repetitive workflows.',
+    'Full-Stack Developer with 2+ years of experience building and deploying web applications with .NET (C#) and Angular.',
+    'Experienced with Azure cloud deployment (App Service, SQL Database, Static Web Apps) and CI/CD pipelines via GitHub Actions.',
+    'By day, I work in back-office operations for Italian insurance providers, and I\'ve found a few ways to make that job easier with code.',
     'Based in Oradea, open to relocation, hybrid or remote roles.',
   ],
   location: 'Oradea, Romania',
@@ -47,6 +48,11 @@ export const SKILL_GROUPS: SkillGroup[] = [
     icon: 'bi-window',
     skills: ['Angular (v12+)', 'TypeScript', 'JavaScript', 'HTML5 & CSS3', 'Bootstrap', 'RxJS', 'Responsive UI'],
   },
+      {
+    title: 'Cloud & Deployment',
+    icon: 'bi-cloud',
+    skills: ['Azure App Service', 'Azure SQL Database', 'Azure Static Web Apps', 'GitHub Actions' , 'CI/CD pipelines', 'GitHub Actions'],
+  },
   {
     title: 'Data, Tools & Infrastructure',
     icon: 'bi-tools',
@@ -80,6 +86,22 @@ export const PROJECTS: Project[] = [
     sourceUrl: 'https://github.com/motocsky09/Somo',
   },
   {
+    name: 'MeigoWeb',
+    summary: [
+      'A full-stack e-commerce platform for clothing retail — Angular, ASP.NET Core and SQL Server — supporting product browsing, cart management and order placement across mobile, tablet and desktop.',
+      'Relational SQL Server schema (products, users, carts, orders) designed with Entity Framework Core, using async/await throughout the data access layer.',
+      'Role-based access control (Customer / Admin) built on IdentityServer 8 and JWT tokens, with hashed passwords and route guards preventing unauthorized access to the admin panel.',
+      'Admin dashboard covering inventory management, order history tracking and a monthly sales chart with calendar-based reporting.',
+      'Deployed the full application to Azure cloud — backend hosted on Azure App Service, database migrated to Azure SQL Database, frontend served via Azure Static Web Apps — with a live production URL.',
+      'Configured end-to-end CI/CD pipeline using GitHub Actions, enabling automatic build and deployment to Azure on every commit to main.',
+    ],
+    year: '2024 - present',
+    status: 'In development',
+    tech: ['Angular', 'ASP.NET Core', 'SQL Server', 'Entity Framework', 'IdentityServer 8', 'Azure App Service' , 'Azure SQL Database' , 'JWT'],
+    demoUrl: 'https://meigowebandrei.z1.web.core.windows.net/home',
+    sourceUrl: 'https://github.com/motocsky09/MeigoWeb',
+  },
+  {
     name: 'Device Management System',
     summary: [
       'A device inventory management platform — Angular SPA on ASP.NET Core and MongoDB — with full CRUD, JWT authentication, role-based access control and device assignment per user.',
@@ -89,18 +111,6 @@ export const PROJECTS: Project[] = [
     year: '2026',
     tech: ['Angular', 'ASP.NET Core', 'MongoDB', 'Ollama', 'JWT'],
     sourceUrl: 'https://github.com/motocsky09/Device-Management',
-  },
-  {
-    name: 'MeigoWeb',
-    summary: [
-      'A full-stack e-commerce platform for clothing retail — Angular, ASP.NET Core and SQL Server — supporting product browsing, cart management and order placement across mobile, tablet and desktop.',
-      'Relational SQL Server schema (products, users, carts, orders) designed with Entity Framework Core, using async/await throughout the data access layer.',
-      'Role-based access control (Customer / Admin) built on IdentityServer 8 and JWT tokens, with hashed passwords and route guards preventing unauthorized access to the admin panel.',
-      'Admin dashboard covering inventory management, order history tracking and a monthly sales chart with calendar-based reporting.',
-    ],
-    year: '2024 - 2025',
-    tech: ['Angular', 'ASP.NET Core', 'SQL Server', 'Entity Framework', 'IdentityServer 8'],
-    sourceUrl: 'https://github.com/motocsky09/MeigoWeb',
   },
   {
     name: 'Wing Tsun Connect',
@@ -155,6 +165,7 @@ export const EXPERIENCE: TimelineItem[] = [
     description: [
       'Design and build end-to-end web applications with .NET (C#) and Angular, applying Clean Architecture, the Repository Pattern and SOLID principles.',
       'Delivered e-commerce, device-management and appointment-booking platforms backed by SQL Server and MongoDB, secured with JWT authentication and role-based access control.',
+      'Azure cloud deployment (App Service, SQL Database, Static Web Apps) and CI/CD pipelines via GitHub Actions.',
     ],
   },
 ];
@@ -173,6 +184,5 @@ export const EDUCATION: TimelineItem[] = [
 
 export const LANGUAGES: LanguageItem[] = [
   { name: 'Romanian', level: 'Native' },
-  { name: 'English', level: 'B2' },
-  { name: 'Italian', level: 'Professional insurance terminology (reading)' },
+  { name: 'English', level: 'A2 (currently enrolled in B1 course)' },
 ];
